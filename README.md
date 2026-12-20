@@ -65,13 +65,13 @@ do that automatically.
 <!--START_SECTION:waka-->
 
 ```txt
-From: 11 December 2026 - To: 18 December 2026
+From: 12 December 2026 - To: 19 December 2026
 
-C           16 mins               ███████▒░░░░░░░░░░░░░░░░░   29.35 %
-Other       11 mins               █████▒░░░░░░░░░░░░░░░░░░░   21.82 %
-Bash        10 mins               █████░░░░░░░░░░░░░░░░░░░░   19.92 %
-Markdown    10 mins               ████▓░░░░░░░░░░░░░░░░░░░░   18.47 %
-Lua         3 mins                █▓░░░░░░░░░░░░░░░░░░░░░░░   06.38 %
+C             21 mins               █████░░░░░░░░░░░░░░░░░░░░   20.27 %
+conf          16 mins               ████░░░░░░░░░░░░░░░░░░░░░   16.15 %
+Markdown      13 mins               ███░░░░░░░░░░░░░░░░░░░░░░   12.62 %
+Lua           13 mins               ███░░░░░░░░░░░░░░░░░░░░░░   12.50 %
+Other         12 mins               ███░░░░░░░░░░░░░░░░░░░░░░   11.49 %
 ```
 
 <!--END_SECTION:waka-->
