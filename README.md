@@ -78,13 +78,13 @@ AI assisted coding.
 <!--START_SECTION:waka-->
 
 ```txt
-From: 20 December 2026 - To: 27 December 2026
+From: 21 December 2026 - To: 28 December 2026
 
-Markdown         1 hr 12 mins          ██████▓░░░░░░░░░░░░░░░░░░   26.52 %
-Lua              1 hr 1 min            █████▓░░░░░░░░░░░░░░░░░░░   22.31 %
-conf             49 mins               ████▓░░░░░░░░░░░░░░░░░░░░   18.26 %
-Bash             21 mins               ██░░░░░░░░░░░░░░░░░░░░░░░   08.00 %
-C                21 mins               ██░░░░░░░░░░░░░░░░░░░░░░░   07.75 %
+Markdown         1 hr 12 mins          ████████▒░░░░░░░░░░░░░░░░   33.80 %
+Lua              51 mins               ██████░░░░░░░░░░░░░░░░░░░   23.94 %
+Bash             21 mins               ██▓░░░░░░░░░░░░░░░░░░░░░░   10.22 %
+C                17 mins               ██░░░░░░░░░░░░░░░░░░░░░░░   08.36 %
+Other            13 mins               █▓░░░░░░░░░░░░░░░░░░░░░░░   06.29 %
 ```
 
 <!--END_SECTION:waka-->
